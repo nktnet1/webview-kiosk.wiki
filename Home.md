@@ -6,7 +6,7 @@ F-Droid:
 
 - https://f-droid.org/packages/uk.nktnet.webviewkiosk
 
-Izzy On Droid:
+IzzyOnDroid:
 
 - https://apt.izzysoft.de/fdroid/index/apk/uk.nktnet.webviewkiosk
 
